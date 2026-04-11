@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Game_RPG\\Game_RPG\\RPG-2D\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{311B11F2-FF04-58AF-2418-80E151AE404D}|Assembly-CSharp.csproj|d:\\game_rpg\\game_rpg\\rpg-2d\\assets\\scripts\\areasound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311B11F2-FF04-58AF-2418-80E151AE404D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\areasound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311B11F2-FF04-58AF-2418-80E151AE404D}|Assembly-CSharp.csproj|d:\\game_rpg\\game_rpg\\rpg-2d\\assets\\scripts\\checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311B11F2-FF04-58AF-2418-80E151AE404D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311B11F2-FF04-58AF-2418-80E151AE404D}|Assembly-CSharp.csproj|d:\\game_rpg\\game_rpg\\rpg-2d\\assets\\scripts\\deadzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311B11F2-FF04-58AF-2418-80E151AE404D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\deadzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311B11F2-FF04-58AF-2418-80E151AE404D}|Assembly-CSharp.csproj|d:\\game_rpg\\game_rpg\\rpg-2d\\assets\\scripts\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311B11F2-FF04-58AF-2418-80E151AE404D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{311B11F2-FF04-58AF-2418-80E151AE404D}|Assembly-CSharp.csproj|d:\\game_rpg\\game_rpg\\rpg-2d\\assets\\scripts\\levelmove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{311B11F2-FF04-58AF-2418-80E151AE404D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\levelmove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AreaSound.cs",
+              "DocumentMoniker": "D:\\Game_RPG\\Game_RPG\\RPG-2D\\Assets\\Scripts\\AreaSound.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\AreaSound.cs",
+              "ToolTip": "D:\\Game_RPG\\Game_RPG\\RPG-2D\\Assets\\Scripts\\AreaSound.cs",
+              "RelativeToolTip": "Assets\\Scripts\\AreaSound.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T10:19:06.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Checkpoint.cs",
+              "DocumentMoniker": "D:\\Game_RPG\\Game_RPG\\RPG-2D\\Assets\\Scripts\\Checkpoint.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Checkpoint.cs",
+              "ToolTip": "D:\\Game_RPG\\Game_RPG\\RPG-2D\\Assets\\Scripts\\Checkpoint.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Checkpoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T10:19:05.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeadZone.cs",
+              "DocumentMoniker": "D:\\Game_RPG\\Game_RPG\\RPG-2D\\Assets\\Scripts\\DeadZone.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DeadZone.cs",
+              "ToolTip": "D:\\Game_RPG\\Game_RPG\\RPG-2D\\Assets\\Scripts\\DeadZone.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DeadZone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T10:19:03.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "D:\\Game_RPG\\Game_RPG\\RPG-2D\\Assets\\Scripts\\Entity.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Entity.cs",
+              "ToolTip": "D:\\Game_RPG\\Game_RPG\\RPG-2D\\Assets\\Scripts\\Entity.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Entity.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T10:18:45.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LevelMove.cs",
+              "DocumentMoniker": "D:\\Game_RPG\\Game_RPG\\RPG-2D\\Assets\\Scripts\\LevelMove.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\LevelMove.cs",
+              "ToolTip": "D:\\Game_RPG\\Game_RPG\\RPG-2D\\Assets\\Scripts\\LevelMove.cs",
+              "RelativeToolTip": "Assets\\Scripts\\LevelMove.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T10:18:17.365Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
